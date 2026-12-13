@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-strength-checker"
+version = "0.1.0"
+description = "CLI password strength checker: entropy, leaked-password and pattern detection"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "helixaau" }]
+requires-python = ">=3.8"
+keywords = ["security", "password", "entropy", "cybersecurity", "education"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/helixaau/password-strength-checker"
+Issues = "https://github.com/helixaau/password-strength-checker/issues"
+
+[project.scripts]
+password-checker = "password_checker.cli:main"
+
+[tool.setuptools]
+packages = ["password_checker"]
+
+[tool.setuptools.package-data]
+password_checker = ["common_passwords.txt"]

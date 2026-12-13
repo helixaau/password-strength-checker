@@ -1,5 +1,9 @@
 # Password Strength Checker
 
+[![tests](https://github.com/helixaau/password-strength-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/helixaau/password-strength-checker/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)
+
 A small command-line tool that estimates how strong a password is and explains **why**.
 
 ## What it does
@@ -24,6 +28,12 @@ Further reading: [NIST SP 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.htm
 ## Usage
 
 Requires Python 3.8+. There are no third-party dependencies.
+
+```bash
+git clone https://github.com/helixaau/password-strength-checker.git
+cd password-strength-checker
+pip install .                          # optional: adds a `password-checker` command
+```
 
 ```bash
 python3 -m password_checker            # hidden prompt
@@ -69,6 +79,10 @@ tests/
 ## Ethical use
 
 This tool is for checking **your own** passwords and for learning. Don't use it to process other people's passwords without their consent, and never paste a real password into a tool or website you don't trust.
+
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), and report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
