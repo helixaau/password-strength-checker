@@ -9,4 +9,4 @@ All notable changes to this project are documented here. The format follows [Kee
 - Detection of common leaked passwords, including simple leetspeak.
 - Detection of sequences and repeated characters.
 - Hidden-input CLI with `--json` and `--stdin` options.
-- Unit tests and GitHub Actions CI.
+- Unit tests and GitHub Actions CI (Python 3.10–3.13).
